@@ -58,13 +58,16 @@ The goal is to see **how raw metrics from Prometheus become visual, real-time gr
 
 6. **Add Prometheus Data Source in Grafana**
 
-**RESULT**
-    *Once configured:*
-        > *Prometheus scrapes data from Kubernetes nodes and components.*
-        > *kube-state-metrics enriches data with cluster object states.*
-        > *Grafana uses Prometheus as a data source to create real-time visual dashboards.*
+## 📊 Result
 
-**LICENSE**
-    *This repo is for educational purposes only. Original source credits go to the respective authors.*
+Once configured:
+
+1. Prometheus scrapes data from Kubernetes nodes and components.
+2. kube-state-metrics enriches data with cluster object states.
+3. Grafana uses Prometheus as a data source to create real-time visual dashboards.
+
+## 📜 License
+
+This repo is for educational purposes only. Original source credits go to the respective authors.
 
 
