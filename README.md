@@ -27,7 +27,7 @@ The goal is to see **how raw metrics from Prometheus become visual, real-time gr
 1. **Add Helm Repositories**
    ```bash
    helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
-   helm repo update```
+   helm repo update
 
 2. **Install kube-state-metrics**
     ```bash
@@ -47,24 +47,24 @@ The goal is to see **how raw metrics from Prometheus become visual, real-time gr
 
 5. **Access Grafana**
     > *Get the Grafana admin password:*
-        ```bash
-        kubectl get secret grafana -o jsonpath="{.data.admin-password}" | base64 --decode
-        ```
+    ```bash
+    kubectl get secret grafana -o jsonpath="{.data.admin-password}" | base64 --decode
+    ```
 
     > *Port forward to access locally:*
-        ```bash
-        kubectl port-forward svc/grafana 3000:80
-        ```
+    ```bash
+    kubectl port-forward svc/grafana 3000:80
+    ```
 
 6. **Add Prometheus Data Source in Grafana**
 
 **RESULT**
-*Once configured:*
-    > *Prometheus scrapes data from Kubernetes nodes and components.*
-    > *kube-state-metrics enriches data with cluster object states.*
-    > *Grafana uses Prometheus as a data source to create real-time visual dashboards.*
+    *Once configured:*
+        > *Prometheus scrapes data from Kubernetes nodes and components.*
+        > *kube-state-metrics enriches data with cluster object states.*
+        > *Grafana uses Prometheus as a data source to create real-time visual dashboards.*
 
 **LICENSE**
-*This repo is for educational purposes only. Original source credits go to the respective authors.*
+    *This repo is for educational purposes only. Original source credits go to the respective authors.*
 
 
